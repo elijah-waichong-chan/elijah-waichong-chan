@@ -4,6 +4,14 @@
 - **System identification and simulation** · Estimating model parameters from hardware measurements and validating the robot’s kinematic and dynamic models.
 - **Reinforcement learning** · Training control policies and deploy on hardware.
 
+### Public contributions
+
+[Dexmate Vega 1P · MuJoCo Menagerie #384](https://github.com/google-deepmind/mujoco_menagerie/pull/384)
+
+Submitted a MuJoCo model of the Dexmate Vega 1P. Actuator parameters were identified from hardware measurements, and the simulation was validated against separate recordings of the robot’s motion.
+
+[Work GitHub · @elijahchan-dexmate](https://github.com/elijahchan-dexmate)
+
 ## Selected projects
 
 ### [Human-quadruped proprioceptive co-transport (HQ-PCoT)](https://github.com/elijah-waichong-chan/hq-pcot)
