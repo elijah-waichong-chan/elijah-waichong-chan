@@ -1,0 +1,25 @@
+## Robotics Engineer at Dexmate
+
+- **System design and control** · Developing low-level control software and integrating it with onboard computing systems.
+- **System identification and simulation** · Estimating model parameters from hardware measurements and validating the robot’s kinematic and dynamic models.
+- **Reinforcement learning** · Training control policies in simulation and supporting their deployment on hardware.
+
+## Selected projects
+
+### [Human-quadruped co-transport](https://github.com/elijah-waichong-chan/hq-pcot)
+
+When the person carrying one end of a 2×4 changes direction, the Unitree Go2 follows. The robot uses feedback from its arm and leg joints to infer where to move, without cameras, LiDAR, or a force/torque sensor.
+
+[Hardware demo](https://www.linkedin.com/posts/elijah-chan-waichong_wanna-share-a-cool-demo-from-my-capstone-activity-7448886037247942656-S5v9) · [D1 arm controller](https://github.com/elijah-waichong-chan/hq-pcot/commit/f26a9f18336f5a8cda7e907746d209c219857878) · [Gripper control](https://github.com/elijah-waichong-chan/hq-pcot/commit/da426cf2e37724c45f831807b9d16f62835ea7b5) · [UC Berkeley team](https://funginstitute.berkeley.edu/capstone-project/from-walking-to-working-a-robot-dog-and-human-safely-carrying-objects-together-in-the-real-world/)
+
+### [Convex MPC for the Unitree Go2](https://github.com/elijah-waichong-chan/go2-convex-mpc)
+
+In MuJoCo, the Go2 trots forward and backward at up to 0.8 m/s. At 48 Hz, each model predictive control update has a 20.8 ms budget. The model update and solver together averaged 2.70 ms.
+
+[Walking demos](https://github.com/elijah-waichong-chan/go2-convex-mpc#locomotion-capabilities) · [Timing plot](https://github.com/elijah-waichong-chan/go2-convex-mpc/blob/main/media/mpc_timing_stats.png) · [What happened on hardware](https://github.com/elijah-waichong-chan/go2-convex-mpc/issues/1)
+
+### [Self-balancing bike](https://www.linkedin.com/posts/elijah-chan-waichong_hardwaretesting-modelvalidation-esp32-activity-7380769277043441664-OUxv)
+
+The bike runs in Simulink. A physical flywheel responds to torque commands through an ESP32 at 100 Hz. The measured speed tracked the model closely during acceleration, but the wheel slowed down faster than predicted.
+
+[LinkedIn](https://www.linkedin.com/in/elijah-chan-waichong) · [Unitree D1 driver](https://github.com/elijah-waichong-chan/icon_lab_d1_driver) · [Aircraft guidance](https://github.com/elijah-waichong-chan/damaged-aircraft-mpc)
