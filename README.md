@@ -2,7 +2,7 @@
 
 - **System design and control** · Developing low-level control software and integrating it with onboard computing systems.
 - **System identification and simulation** · Estimating model parameters from hardware measurements and validating the robot’s kinematic and dynamic models.
-- **Reinforcement learning** · Training control policies in simulation and supporting their deployment on hardware.
+- **Reinforcement learning** · Training control policies and deploy on hardware.
 
 ## Selected projects
 
