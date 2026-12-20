@@ -10,7 +10,7 @@
 
 I used hardware recordings to fit servo gains, damping, and command filters for the Vega 1P. Across 15 unloaded validation trials, joint-angle RMSE was **0.209°** for the fitted model and 3.876° for the baseline.
 
-[Validation results and replay](https://elijahchan.dev/#vega) · [MuJoCo Menagerie submission #384](https://github.com/google-deepmind/mujoco_menagerie/pull/384)
+[Validation results and replay](https://elijahchan.dev/projects/vega) · [MuJoCo Menagerie submission #384](https://github.com/google-deepmind/mujoco_menagerie/pull/384)
 
 ## Selected projects
 
