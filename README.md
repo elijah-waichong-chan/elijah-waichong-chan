@@ -1,16 +1,16 @@
 ## Robotics Engineer at Dexmate
 
+[**elijahchan.dev**](https://elijahchan.dev/) · [LinkedIn](https://www.linkedin.com/in/elijah-chan-waichong/) · [Work GitHub](https://github.com/elijahchan-dexmate)
+
 - **System design and control** · Developing low-level control software and integrating it with onboard computing systems.
 - **System identification and simulation** · Estimating model parameters from hardware measurements and validating the robot’s kinematic and dynamic models.
-- **Reinforcement learning** · Training control policies and deploy on hardware.
+- **Reinforcement learning** · Training control policies in simulation and deploying them on hardware.
 
-### Public contributions
+### Dexmate Vega 1P in MuJoCo
 
-[Dexmate Vega 1P · MuJoCo Menagerie #384](https://github.com/google-deepmind/mujoco_menagerie/pull/384)
+I used hardware recordings to fit servo gains, damping, and command filters for the Vega 1P. Across 15 unloaded validation trials, joint-angle RMSE was **0.209°** for the fitted model and 3.876° for the baseline.
 
-Submitted a MuJoCo model of the Dexmate Vega 1P. Actuator parameters were identified from hardware measurements, and the simulation was validated against separate recordings of the robot’s motion.
-
-[Work GitHub · @elijahchan-dexmate](https://github.com/elijahchan-dexmate)
+[Validation results and replay](https://elijahchan.dev/#vega) · [MuJoCo Menagerie submission #384](https://github.com/google-deepmind/mujoco_menagerie/pull/384)
 
 ## Selected projects
 
@@ -26,7 +26,7 @@ In MuJoCo, the Go2 trots forward and backward at up to 0.8 m/s. At 48 Hz, each m
 
 [Walking demos](https://github.com/elijah-waichong-chan/go2-convex-mpc#locomotion-capabilities) · [Timing plot](https://github.com/elijah-waichong-chan/go2-convex-mpc/blob/main/media/mpc_timing_stats.png) · [What happened on hardware](https://github.com/elijah-waichong-chan/go2-convex-mpc/issues/1)
 
-### [MPC guidance for a damaged aircraft](https://github.com/elijah-waichong-chan/damaged-aircraft-mpc)
+### [Fault-tolerant aircraft MPC](https://github.com/elijah-waichong-chan/damaged-aircraft-mpc)
 
 In simulation, the controller tracks a landing path aligned with the runway. If damage limits the aircraft’s ability to maneuver, the planner computes a new path only when the original approach becomes infeasible.
 
@@ -34,10 +34,6 @@ In simulation, the controller tracks a landing path aligned with the runway. If 
 
 A C++ driver for the Unitree D1 arm sends position commands and reports joint angles, velocities, and servo currents at 20 Hz by default.
 
-### [Self-balancing bike](https://www.linkedin.com/posts/elijah-chan-waichong_hardwaretesting-modelvalidation-esp32-activity-7380769277043441664-OUxv)
+### [Hardware-in-the-loop test for a self-balancing bicycle](https://www.linkedin.com/posts/elijah-chan-waichong_hardwaretesting-modelvalidation-esp32-activity-7380769277043441664-OUxv)
 
-The bike runs in Simulink. A physical flywheel responds to torque commands through an ESP32 at 100 Hz. The measured speed tracked the model closely during acceleration, but the wheel slowed down faster than predicted.
-
----
-
-[LinkedIn](https://www.linkedin.com/in/elijah-chan-waichong)
+An ESP32 exchanges torque commands and sensor readings between a physical flywheel and a simulated bicycle at 100 Hz. The simulated bicycle recovered from a 2° lean in about 0.5 seconds.
